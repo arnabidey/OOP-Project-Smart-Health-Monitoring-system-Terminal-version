@@ -1,0 +1,15 @@
+======================================================================
+ REGISTERED USERS  (passwords are shown ENCRYPTED - they cannot be read)
+======================================================================
+
+User #1
+  User ID                : 1
+  Username               : arnabidey89
+  Password (encrypted)   : UaaK06e+dTl4CWUPj/V50RiO6dvfnDxGtrZSpImqG68=
+  Full name              : Arnabi Dey
+  Email                  : arnabidey67@gmail.com
+  Phone                  : 01842312737
+  Emergency contact name : Momo
+  Emergency contact phone: 01999334535
+
+======================================================================
